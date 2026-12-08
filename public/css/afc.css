@@ -664,7 +664,9 @@ footer {
 }
 
 .campaign-ptap2026__route iframe {
+    display: block;
     max-width: 100%;
+    margin: 0 auto;
 }
 
 .campaign-ptap2026__runners ul {
