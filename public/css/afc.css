@@ -657,16 +657,24 @@ footer {
     line-height: 1.6;
 }
 
-.campaign-ptap2026__route .strava-embed-placeholder {
-    width: 100%;
-    max-width: 100%;
+.campaign-ptap2026__maps {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.campaign-ptap2026__map {
+    min-width: 0;
     overflow: hidden;
 }
 
-.campaign-ptap2026__route iframe {
+.campaign-ptap2026__map .strava-embed-placeholder,
+.campaign-ptap2026__map iframe {
     display: block;
+    width: 100%;
     max-width: 100%;
-    margin: 0 auto;
+    height: 420px !important;
+    margin: 0;
 }
 
 .campaign-ptap2026__runners ul {
