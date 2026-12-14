@@ -585,6 +585,15 @@ footer {
     margin: 0 auto;
 }
 
+.legacy-content .campaign-ptap2026__group-photo {
+    display: block;
+    width: 100%;
+    max-width: 960px;
+    height: auto;
+    margin: 20px auto 0;
+    border-radius: 8px;
+}
+
 .campaign-ptap2026__panel {
     margin-top: 22px;
     padding: 24px;
