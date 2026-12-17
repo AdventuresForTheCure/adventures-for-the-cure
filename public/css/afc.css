@@ -518,6 +518,12 @@ footer {
     background: #990000;
 }
 
+.campaign-ptap2026__join .afc-action-button:disabled {
+    color: #fff;
+    background: #777;
+    cursor: not-allowed;
+}
+
 .campaign-ptap2026__partner-link {
     text-decoration: underline;
     text-underline-offset: 0.15em;
